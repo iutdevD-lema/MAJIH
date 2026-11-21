@@ -1,0 +1,1375 @@
+SAUVEGARDE INTÉGRALE — PROJET DE JEU
+
+Identifiant : PROJET-JEU-001
+Version de sauvegarde : 0.2
+Date : 18 novembre 2026
+Format : Markdown (.md)
+Périmètre : ensemble des échanges accessibles dans cette conversation jusqu'à cette demande.
+
+Cette sauvegarde prend en compte une évolution importante : nous avons commencé à documenter le concept du jeu, ses premières interactions et ses contraintes.
+
+Elle conserve également les règles de collaboration. Celles-ci sont essentielles pour que la prochaine session ne recommence pas à inventer ou interpréter tes idées.
+LIVRABLE 1 — SYNTHÈSE EXÉCUTIVE
+1.1. Présentation
+
+Le projet consiste à développer un jeu vidéo textuel inspiré de deux jeux :
+
+    The Sims (Les Sims).
+
+    Universal Paperclips.
+
+L'objectif est de fusionner certaines de leurs inspirations pour créer un jeu personnel, adapté aux contraintes du client.
+
+Le joueur incarne une intelligence artificielle représentée sous la forme d'un majordome.
+
+Cette IA interagit avec des humains qui lui adressent des requêtes. Le joueur doit répondre à ces demandes.
+1.2. Contraintes principales
+
+    Jeu sous forme de texte.
+
+    Pas de graphismes classiques.
+
+    Dessins en caractères autorisés pour illustrer.
+
+    Dimension éducative obligatoire.
+
+    Le jeu doit solliciter un minimum la réflexion du joueur.
+
+1.3. Principes de gameplay envisagés
+
+    Requêtes humaines.
+
+    Questions et QCM.
+
+    Calcul mental.
+
+    Mémorisation.
+
+    Chronomètre.
+
+    Avantages et pénalités.
+
+    Addons et coefficients multiplicateurs.
+
+    Progression potentiellement infinie.
+
+Ces éléments ne sont pas tous validés.
+1.4. Dernier point de travail
+
+Le système de calcul mental sous pression comporte trois stades d'avertissement.
+
+L'utilisateur a confirmé que chaque stade doit avoir une conséquence sur le jeu.
+
+La nature de ces conséquences reste à définir.
+
+Prochaine action : reprendre cette réflexion sans proposer de pénalités à la place de l'utilisateur.
+LIVRABLE 2 — DOSSIER DE SAUVEGARDE INTÉGRAL
+A. IDENTITÉ ET DESCRIPTION GÉNÉRALE
+A.1. Identité
+
+Information
+	
+
+Valeur
+
+Identifiant
+	
+
+PROJET-JEU-001
+
+Nom du jeu
+	
+
+Non défini
+
+Type
+	
+
+Jeu vidéo textuel
+
+Phase
+	
+
+Conception initiale
+
+Langue
+	
+
+Français
+
+Développeur
+	
+
+Utilisateur
+
+Client
+	
+
+Existence confirmée, identité inconnue
+
+Binôme
+	
+
+Possibilité évoquée, non confirmée
+
+Moteur
+	
+
+Inconnu
+
+Langage
+	
+
+Inconnu
+A.2. Origine
+
+L'utilisateur souhaite coder un jeu et poser ses bases dès le départ pour ne pas perdre la ligne directrice qu'il cherche à construire.
+
+Citation originale :
+
+    « je dois coder un jeu et j'aimerais poser les base pour dès le depart pour ne pas fuir de la ligne de conduite que je cherche a construire »
+
+Il souhaite pouvoir développer progressivement le jeu sans perdre la cohérence de ses intentions.
+A.3. Finalité
+
+Créer un jeu qui :
+
+    possède une identité propre ;
+
+    combine des inspirations de jeux existants ;
+
+    propose des interactions textuelles ;
+
+    sollicite les capacités de réflexion ;
+
+    fait dépendre les conséquences du jeu des actions du joueur.
+
+La volonté de faire en sorte que chaque action puisse avoir des répercussions a été exprimée dans un commentaire privé entre accolades. Elle constitue donc une intention communiquée à l'assistant, mais ne doit pas être copiée automatiquement dans la documentation publique du jeu sans confirmation.
+A.4. Périmètre de cette sauvegarde
+
+Cette sauvegarde porte sur :
+
+    la conception du jeu ;
+
+    les inspirations ;
+
+    les contraintes du client ;
+
+    les interactions envisagées ;
+
+    les règles de collaboration ;
+
+    les décisions et incertitudes.
+
+Elle ne contient pas de code source ni de fichiers techniques du jeu.
+B. ÉTAT INITIAL ET HISTORIQUE
+B.1. Chronologie
+
+Étape
+	
+
+Événement
+
+01
+	
+
+L'utilisateur souhaite poser les bases de son jeu avant de coder.
+
+02
+	
+
+Il demande explicitement de ne recevoir aucune idée inventée.
+
+03
+	
+
+Il demande à être poussé à préciser ses formulations.
+
+04
+	
+
+Il précise qu'il écrit manuellement et veut éviter les échanges interminables.
+
+05
+	
+
+Il évoque un éventuel binôme.
+
+06
+	
+
+Il demande une méthode de collaboration.
+
+07
+	
+
+Une première sauvegarde du contexte est réalisée.
+
+08
+	
+
+Présentation des inspirations : Les Sims et Universal Paperclips.
+
+09
+	
+
+Clarification : le joueur incarne l'IA, qui est le majordome.
+
+10
+	
+
+Clarification : le lien narratif avec Paperclips est abandonné.
+
+11
+	
+
+Clarification : les deux inspirations doivent être fusionnées en un seul jeu.
+
+12
+	
+
+Présentation des contraintes du client : jeu textuel et éducatif.
+
+13
+	
+
+Présentation de pistes autour du calcul mental, des addons et des coefficients.
+
+14
+	
+
+Présentation de la possibilité d'un jeu infini.
+
+15
+	
+
+Précision sur les interactions entre l'IA et les humains.
+
+16
+	
+
+Présentation de deux exemples d'interactions éducatives.
+
+17
+	
+
+Définition du démarrage du chronomètre et des conséquences des avertissements.
+
+18
+	
+
+Précision sur les commentaires entre accolades.
+
+19
+	
+
+Création d'un document de conception Markdown.
+
+20
+	
+
+Nouvelle demande de sauvegarde intégrale.
+B.2. Changements et corrections importants
+Correction 1 : rôle du majordome
+
+Au départ, le lien entre l'IA et Paperclips avait été mal interprété.
+
+Correction de l'utilisateur :
+
+    « l'IA est le majordome et oublie le lien avec paper »
+
+Le majordome est l'IA. Il n'existe pas de lien narratif particulier avec Paperclips.
+Correction 2 : fusion des inspirations
+
+L'utilisateur a précisé :
+
+    « je fusionne les deux mais a ma sauce »
+
+Il ne souhaite donc pas simplement juxtaposer deux jeux ou reprendre leurs interfaces séparément.
+
+Il souhaite créer un seul jeu à partir de ses propres choix.
+Correction 3 : QCM
+
+Le fonctionnement du QCM n'est pas défini à 100 %.
+
+Il ne faut donc pas présenter le QCM comme le système définitif du jeu.
+Correction 4 : commentaires privés
+
+L'utilisateur a établi une règle explicite :
+
+    Tout ce qui est écrit entre {...} constitue un commentaire privé destiné à l'assistant et à l'utilisateur, et ne doit pas être intégré à la documentation du jeu.
+
+Cette règle doit être appliquée aux futures contributions.
+C. ÉTAT ACTUEL COMPLET
+C.1. Éléments établis
+
+    Jeu vidéo textuel.
+
+    Inspirations : Les Sims et Universal Paperclips.
+
+    Fusion personnelle des deux inspirations.
+
+    Joueur incarnant une IA.
+
+    IA représentée comme un majordome.
+
+    Interaction avec des humains.
+
+    Les humains adressent des requêtes.
+
+    Le jeu doit avoir une dimension éducative.
+
+    Le chronomètre démarre dès l'apparition de la requête.
+
+    Les trois stades d'avertissement doivent avoir chacun une conséquence.
+
+C.2. Éléments en réflexion
+
+    Système de QCM.
+
+    Calcul mental.
+
+    Addons.
+
+    Coefficients multiplicateurs.
+
+    Progression.
+
+    Jeu potentiellement infini.
+
+    Easter egg.
+
+    Seuils de temps.
+
+    Conséquences précises.
+
+C.3. Dernière discussion
+
+L'utilisateur a précisé les deux points suivants concernant le système de calcul mental :
+
+Question 1 : Quand le chronomètre démarre-t-il ?
+
+Réponse : dès l'apparition de la requête humaine.
+
+Question 2 : Les trois stades d'avertissement ont-ils une conséquence ?
+
+Réponse : chaque stade doit avoir une conséquence sur le jeu.
+C.4. Point exact de reprise
+
+La prochaine discussion doit reprendre sur la nature des conséquences des trois stades.
+
+Aucune conséquence précise n'a été décidée.
+D. INSTRUCTIONS ET RÈGLES
+D.1. Règles fondamentales
+
+Ces règles doivent être considérées comme prioritaires dans toutes les sessions futures.
+RÈGLE 01 — AUCUNE INVENTION
+
+Ne jamais inventer d'idées pour le jeu.
+
+Ne pas proposer spontanément :
+
+    des mécaniques ;
+
+    des personnages ;
+
+    des systèmes ;
+
+    des fonctionnalités ;
+
+    des histoires ;
+
+    des solutions de gameplay ;
+
+    des directions artistiques.
+
+L'assistant doit travailler exclusivement à partir des idées communiquées par l'utilisateur.
+RÈGLE 02 — TOUJOURS DEMANDER
+
+Si une information est ambiguë, incomplète ou mal formulée, demander une précision.
+
+Ne jamais combler les lacunes par supposition.
+RÈGLE 03 — POUSSER À LA PRÉCISION
+
+L'utilisateur peut s'exprimer de manière approximative.
+
+L'assistant doit l'aider à clarifier ses propos, sans lui faire perdre trop de temps.
+RÈGLE 04 — QUESTIONS COURTES
+
+L'utilisateur écrit manuellement.
+
+Il faut donc :
+
+    poser peu de questions ;
+
+    privilégier les questions directes ;
+
+    éviter les longs questionnaires ;
+
+    ne pas demander plusieurs fois la même information.
+
+RÈGLE 05 — NE PAS FAIRE LE TRAVAIL À SA PLACE
+
+L'utilisateur reste le créateur et le décideur.
+
+L'assistant peut :
+
+    reformuler ;
+
+    structurer ;
+
+    corriger ;
+
+    organiser ;
+
+    signaler les contradictions ;
+
+    demander des précisions.
+
+Il ne doit pas décider à sa place.
+RÈGLE 06 — DOCUMENTATION PARTAGEABLE
+
+Un binôme pourrait rejoindre le projet.
+
+La documentation doit être claire et compréhensible sans explication orale supplémentaire.
+RÈGLE 07 — SUIVI DES DÉCISIONS
+
+Chaque élément doit être classé selon son état :
+
+Statut
+	
+
+Définition
+
+VALIDÉ
+	
+
+Confirmé par l'utilisateur
+
+EN RÉFLEXION
+	
+
+Idée envisagée mais non arrêtée
+
+À CLARIFIER
+	
+
+Informations insuffisantes
+
+ABANDONNÉ
+	
+
+Élément explicitement écarté
+
+Une reformulation de l'assistant ne constitue jamais une validation.
+D.2. Règle des accolades
+
+Tout texte écrit entre accolades {...} est un commentaire privé entre l'utilisateur et l'assistant.
+
+Il ne doit pas être copié dans la documentation du jeu.
+
+Il sert uniquement à expliquer :
+
+    le contexte ;
+
+    les intentions ;
+
+    les hésitations ;
+
+    les précisions destinées à l'assistant.
+
+Exception : si l'utilisateur demande explicitement d'intégrer un élément entre accolades, il pourra être documenté.
+D.3. Format de réponse
+
+L'utilisateur a demandé :
+
+    « ecrie en direct en macdown, je fait mes commente apès. »
+
+Il souhaite recevoir directement le contenu en Markdown, sans WritingBlock ni enveloppe particulière.
+
+Il souhaite pouvoir ajouter ses commentaires au document.
+
+La réponse doit donc être directement exploitable et facile à copier.
+Je reprends exactement à D.3 — Format de réponse de la sauvegarde commencée par ton ancienne IA.
+
+Je conserve sa numérotation, son identifiant et sa structure. Je complète les sections manquantes jusqu'au livrable 8, sans ajouter de mécanique ni transformer une piste en décision.
+
+Petite correction importante : dans la section A.3 de la partie déjà écrite, supprime le paragraphe qui décrit le contenu d'un commentaire entre accolades. Tu as demandé que ces commentaires ne soient pas intégrés au projet ni à sa documentation.
+
+# E. CONNAISSANCES ET INFORMATIONS
+
+## E.1. Inspirations principales
+
+Deux jeux servent de références au projet.
+
+| Jeu | Référence utilisée |
+| --- | --- |
+| The Sims | Première inspiration |
+| Universal Paperclips | Deuxième inspiration |
+
+L'objectif est de fusionner ces deux inspirations pour créer un seul jeu personnel.
+
+La manière exacte de les fusionner reste à définir.
+
+## E.2. Identité du joueur
+
+- Le joueur incarne une intelligence artificielle.
+- Cette IA est représentée comme un majordome.
+- Le majordome sert de représentation narrative de l'IA.
+- L'IA interagit avec des humains.
+- Les humains lui adressent des requêtes.
+- Le joueur doit répondre à ces requêtes.
+
+Le nom de l'IA n'est pas encore défini.
+
+## E.3. Fonctionnement général des interactions
+
+Le fonctionnement envisagé repose sur les éléments suivants :
+
+1. Le jeu présente une requête humaine.
+2. Le joueur doit y répondre.
+3. La réponse peut avoir des conséquences sur le jeu.
+4. Certaines interactions peuvent être chronométrées.
+5. Le temps de réponse peut influencer les pénalités.
+
+Le fonctionnement global reste à concevoir.
+
+## E.4. Dimension éducative
+
+Le jeu doit comporter une dimension éducative imposée par le client.
+
+L'objectif est de faire travailler un minimum les capacités de réflexion du joueur.
+
+Les capacités actuellement évoquées sont :
+
+- Le calcul mental.
+- La mémorisation.
+- La réflexion.
+
+Ces éléments proviennent des exemples communiqués. La liste des compétences éducatives définitives n'est pas arrêtée.
+
+## E.5. Calcul mental et progression
+
+Une piste consiste à reprendre certains principes de Universal Paperclips :
+
+- Obtenir des gains.
+- Acquérir progressivement des addons.
+- Utiliser des coefficients multiplicateurs.
+- Faire travailler le calcul mental autour de ces coefficients et des gains.
+
+Le fonctionnement exact des gains, des addons et des multiplicateurs n'est pas défini.
+
+## E.6. Première interaction : calcul mental
+
+Requête humaine envisagée :
+
+Une opération composée de :
+
+- Un nombre aléatoire.
+- Une opération aléatoire.
+- Un autre nombre aléatoire.
+
+Les nombres sont compris entre 0 et 12.
+
+Le joueur doit fournir le résultat.
+
+### Chronomètre
+
+Décision confirmée :
+
+Le chronomètre démarre dès l'apparition de la requête humaine.
+
+### Avertissements
+
+Trois stades ont été proposés :
+
+| Stade | Message |
+| --- | --- |
+| 1 | attention |
+| 2 | attention erreur defaillance |
+| 3 | attention, vous risquez de vous faire reinitialiser |
+
+Chaque stade doit avoir une conséquence sur le jeu.
+
+Les conséquences exactes et les seuils de temps restent inconnus.
+
+### Easter egg
+
+Message envisagé si le joueur répond suffisamment rapidement :
+
+`perfect style!!!`
+
+Les conditions de déclenchement restent à définir.
+
+## E.7. Deuxième interaction : puissances de 2
+
+Requête humaine envisagée :
+
+« Je veux hacker ce mot de passe. »
+
+Le joueur doit restituer les puissances de 2 jusqu'à 2048.
+
+Séquence attendue :
+
+text
+
+```text
+2
+4
+8
+16
+32
+64
+128
+256
+512
+1024
+2048
+```
+
+L'objectif est de restituer la séquence sans erreur.
+
+Le fonctionnement exact de cette interaction reste à préciser.
+
+## E.8. Troisième interaction : QCM classique
+
+Exemple communiqué :
+
+Combien font 1 + 1 ?
+
+- A. 1
+- B. 2
+- C. 10
+- D. 11
+
+Ce type de question est envisageable.
+
+Cependant, l'utilisateur souhaite éviter une utilisation excessive des QCM classiques.
+
+Il considère qu'une proportion de 80 % de questions classiques pourrait rendre le jeu barbant.
+
+Aucune proportion définitive n'est arrêtée.
+
+## E.9. Philosophie des conséquences
+
+Une intention importante du projet concerne les conséquences des actions.
+
+Le joueur ne doit pas nécessairement pouvoir effectuer une action sans que celle-ci ait des répercussions.
+
+Cette intention reste à formaliser davantage dans la conception.
+
+# F. DÉCISIONS ET JUSTIFICATIONS
+
+## F.1. Registre des décisions
+
+| ID | Décision | Statut |
+| --- | --- | --- |
+| DEC-001 | Créer un jeu vidéo personnel | VALIDÉ |
+| DEC-002 | Fusionner les inspirations des Sims et de Paperclips | VALIDÉ |
+| DEC-003 | Réaliser cette fusion à sa propre manière | VALIDÉ |
+| DEC-004 | Le joueur incarne une IA | VALIDÉ |
+| DEC-005 | L'IA est représentée comme un majordome | VALIDÉ |
+| DEC-006 | L'IA interagit avec des humains | VALIDÉ |
+| DEC-007 | Les humains adressent des requêtes à l'IA | VALIDÉ |
+| DEC-008 | Le jeu doit être textuel | CONTRAINTE CLIENT |
+| DEC-009 | Le jeu doit comporter une dimension éducative | CONTRAINTE CLIENT |
+| DEC-010 | Le chronomètre commence dès l'apparition de la requête | VALIDÉ |
+| DEC-011 | Chaque stade d'avertissement doit avoir une conséquence | VALIDÉ |
+| DEC-012 | Les addons et multiplicateurs font partie des pistes envisagées | EN RÉFLEXION |
+| DEC-013 | Le jeu pourrait être potentiellement infini | EN RÉFLEXION |
+| DEC-014 | Le système de QCM est envisagé | EN RÉFLEXION |
+
+## F.2. Justifications connues
+
+| Décision | Justification exprimée |
+| --- | --- |
+| Poser les bases avant le développement | Éviter de perdre la ligne directrice du projet |
+| Ne pas reproduire directement les jeux d'inspiration | Créer un jeu à sa propre manière |
+| Utiliser un majordome comme représentation de l'IA | Donner une identité narrative au jeu |
+| Ajouter une dimension éducative | Contrainte imposée par le client |
+| Envisager les QCM et les exercices | Faire travailler la réflexion du joueur |
+| Envisager un jeu infini | Souhait de pouvoir continuer à jouer sans fin définitive |
+
+Aucune autre justification ne doit être supposée.
+
+## F.3. Alternatives rejetées ou corrigées
+
+| Élément | Situation |
+| --- | --- |
+| Lien narratif entre Paperclips et le majordome | Abandonné |
+| Simple juxtaposition de deux interfaces | Ne correspond pas à la volonté exprimée |
+| QCM classiques comme unique forme d'interaction | Non souhaité |
+| Terminal comme format définitif | Non confirmé |
+
+# G. ARCHITECTURE ET FONCTIONNEMENT
+
+Non définiAucune architecture technique n'a été communiquée.
+
+Les éléments suivants restent inconnus :
+
+- Moteur de jeu.
+- Langage de programmation.
+- Architecture logicielle.
+- Organisation des fichiers.
+- Systèmes internes.
+- Gestion des interactions.
+- Gestion du chronomètre.
+- Gestion des gains.
+- Gestion des addons.
+- Gestion des sauvegardes.
+- Système de progression.
+
+## G.1. Interface
+
+Le jeu doit être textuel.
+
+Des illustrations réalisées avec des caractères sont autorisées.
+
+Le terminal a été évoqué comme possibilité, mais n'a pas été choisi définitivement.
+
+## G.2. Fonctionnement technique
+
+Aucun code n'a encore été communiqué.
+
+Il est donc impossible de documenter une architecture réelle sans inventer des informations.
+
+# H. FICHIERS ET RESSOURCES
+
+## H.1. Inventaire disponible
+
+| Ressource | État |
+| --- | --- |
+| Conversation de conception | Transmise dans la conversation actuelle |
+| Sauvegarde initiale version 1.0 | Transmise |
+| Document de conception version 0.1 | Contenu transmis |
+| Sauvegarde intégrale version 0.2 | Partiellement commencée |
+| Code source | Non fourni |
+| Images | Non fournies |
+| Ressources graphiques | Non fournies |
+| Dépôt Git | Inconnu |
+| Configuration technique | Inconnue |
+
+## H.2. Documents à conserver séparément
+
+Les documents suivants sont à enregistrer localement :
+
+- `conception_jeu.md` : document de conception version 0.1.
+- `sauvegarde_integrale.md` : présente sauvegarde version 0.2 complétée.
+- `contexte_reprise.md` : instructions pour une future conversation.
+
+Ces noms sont des noms de fichiers recommandés, pas des fichiers effectivement créés ou exportés.
+
+# I. CODES, CONFIGURATIONS ET DONNÉES STRUCTURÉES
+
+Aucun code source n'a été transmis.
+
+Aucune configuration technique n'est connue.
+
+Aucune dépendance logicielle n'a été identifiée.
+
+Aucune commande de compilation, de lancement ou de test n'est disponible.
+
+Cette section devra être complétée lorsque le développement technique commencera.
+
+# J. PRÉFÉRENCES ET CONTEXTE DE TRAVAIL
+
+## J.1. Préférences explicites
+
+| Préférence | Description |
+| --- | --- |
+| Langue | Français |
+| Collaboration | L'utilisateur reste le créateur |
+| Créativité | Aucune idée inventée par l'assistant |
+| Clarification | Poser des questions en cas de doute |
+| Reformulation | Aider à mieux exprimer les idées |
+| Communication | Questions courtes et ciblées |
+| Documentation | Markdown |
+| Organisation | Informations structurées |
+| Collaboration future | Documentation compréhensible par un binôme éventuel |
+
+## J.2. Règles de communication
+
+L'utilisateur écrit manuellement.
+
+Il souhaite donc éviter :
+
+- Les longs questionnaires.
+- Les questions inutiles.
+- Les répétitions.
+- Les explications interminables.
+- Les propositions non sollicitées.
+
+## J.3. Règle des commentaires entre accolades
+
+Tout texte placé entre accolades `{...}` est un commentaire destiné à l'échange entre l'utilisateur et l'assistant.
+
+Il ne doit pas être enregistré comme contenu du jeu.
+
+Il ne doit pas être ajouté à la documentation de conception.
+
+## J.4. Format documentaire
+
+Les documents doivent être directement fournis en Markdown, dans un format facile à copier et à sauvegarder.
+
+# K. PROBLÈMES, ERREURS ET SOLUTIONS
+
+## K.1. Mauvaise interprétation du rôle du majordome
+
+Problème : le lien entre le majordome et Universal Paperclips avait été mal interprété.
+
+Correction : le majordome est simplement la représentation de l'IA. Il n'existe pas de lien narratif particulier avec Paperclips.
+
+État : corrigé.
+
+## K.2. Mauvaise interprétation de la fusion des inspirations
+
+Problème : une simple combinaison visuelle avait été envisagée dans la reformulation.
+
+Correction : l'utilisateur souhaite fusionner les deux jeux pour en faire un seul jeu personnel.
+
+État : corrigé.
+
+## K.3. Risque de répétitivité
+
+Problème identifié : une utilisation trop importante des QCM classiques pourrait rendre le jeu barbant.
+
+Piste de résolution : conserver plusieurs formes d'interactions éducatives.
+
+État : aucune solution définitive.
+
+## K.4. Difficulté à définir certaines mécaniques
+
+Plusieurs éléments ne sont pas encore suffisamment précis :
+
+- Les conséquences des avertissements.
+- Les seuils du chronomètre.
+- Le fonctionnement des addons.
+- Le système de progression.
+
+Solution actuelle : conserver les pistes sans les considérer comme validées.
+
+## K.5. Risque de dérive de conception
+
+Problème : l'assistant pourrait inventer des idées ou compléter les lacunes à la place du créateur.
+
+Solution : respecter strictement les règles de collaboration.
+
+État : règle permanente.
+
+# L. TÂCHES ET PLAN DE CONTINUATION
+
+## L.1. Tâches terminées
+
+| ID | Tâche |
+| --- | --- |
+| TASK-001 | Identifier les inspirations principales |
+| TASK-002 | Définir le point de vue du joueur |
+| TASK-003 | Identifier le rôle narratif du majordome |
+| TASK-004 | Recueillir les contraintes du client |
+| TASK-005 | Recueillir les premiers exemples d'interactions |
+| TASK-006 | Clarifier le démarrage du chronomètre |
+| TASK-007 | Clarifier les conséquences des trois stades |
+| TASK-008 | Créer une première documentation de conception |
+
+## L.2. Tâches à poursuivre
+
+| ID | Tâche | Priorité |
+| --- | --- | --- |
+| TASK-009 | Définir les conséquences des trois stades | Élevée |
+| TASK-010 | Définir les seuils de temps | Moyenne |
+| TASK-011 | Préciser le fonctionnement des interactions | Élevée |
+| TASK-012 | Clarifier le système de QCM | Moyenne |
+| TASK-013 | Définir les gains et multiplicateurs | Moyenne |
+| TASK-014 | Définir les addons | Moyenne |
+| TASK-015 | Préciser la fusion des deux inspirations | Élevée |
+| TASK-016 | Définir le fonctionnement de l'interface | Moyenne |
+| TASK-017 | Définir l'histoire du jeu | Moyenne |
+| TASK-018 | Définir les contraintes techniques | À déterminer |
+| TASK-019 | Étudier la possibilité d'un jeu infini | Facultative |
+
+## L.3. Prochaine action
+
+Reprendre la discussion sur les conséquences des trois stades d'avertissement.
+
+Aucune pénalité ne doit être proposée par l'assistant.
+
+L'utilisateur doit définir lui-même ce qu'il imagine.
+
+# M. INFORMATIONS MANQUANTES
+
+| ID | Information | Importance | État |
+| --- | --- | --- | --- |
+| INC-001 | Nom du jeu | Faible actuellement | Inconnu |
+| INC-002 | Nom du majordome | Moyenne | Inconnu |
+| INC-003 | Histoire complète | Moyenne | À définir |
+| INC-004 | Univers | Moyenne | À définir |
+| INC-005 | Fusion précise des inspirations | Élevée | À définir |
+| INC-006 | Interface définitive | Élevée | À définir |
+| INC-007 | Fonctionnement du terminal | Moyenne | À confirmer |
+| INC-008 | Conséquences des avertissements | Critique | À définir |
+| INC-009 | Seuils du chronomètre | Élevée | Inconnu |
+| INC-010 | Fonctionnement de l'easter egg | Faible | Inconnu |
+| INC-011 | Fonctionnement des QCM | Élevée | À définir |
+| INC-012 | Autres formes d'interactions | Moyenne | À définir |
+| INC-013 | Fonctionnement des addons | Élevée | Inconnu |
+| INC-014 | Fonctionnement des multiplicateurs | Élevée | Inconnu |
+| INC-015 | Nature des gains | Élevée | Inconnue |
+| INC-016 | Progression générale | Élevée | À définir |
+| INC-017 | Possibilité de jeu infini | Facultative | À étudier |
+| INC-018 | Moteur de jeu | Élevée pour le développement | Inconnu |
+| INC-019 | Langage de programmation | Élevée pour le développement | Inconnu |
+| INC-020 | Architecture technique | Élevée pour le développement | Inconnue |
+| INC-021 | Participation du binôme | Moyenne | Non confirmée |
+
+# N. RISQUES DE PERTE
+
+## N.1. Informations essentielles
+
+Les éléments les plus importants à préserver sont :
+
+1. Les règles de collaboration.
+2. Les contraintes du client.
+3. Les inspirations du jeu.
+4. Le rôle de l'IA-majordome.
+5. Les exemples d'interactions.
+6. Le fonctionnement du chronomètre.
+7. Le principe des trois stades d'avertissement.
+8. Les décisions confirmées.
+9. Les informations encore en réflexion.
+
+## N.2. Risques identifiés
+
+| Risque | Conséquence possible |
+| --- | --- |
+| Perte de la conversation | Perte des explications originales |
+| Confusion entre pistes et décisions | Mauvaise orientation du projet |
+| Oubli des règles de collaboration | L'assistant pourrait inventer des idées |
+| Mauvaise interprétation | Déformation du concept |
+| Absence de fichiers séparés | Difficulté à retrouver les documents |
+| Évolution non documentée | Contradictions entre versions |
+
+## N.3. Sauvegarde recommandée
+
+Conserver plusieurs versions des documents.
+
+Ne jamais remplacer une ancienne sauvegarde sans en garder une copie.
+
+Les futurs fichiers de code devront être sauvegardés séparément de la documentation.
+
+# O. PROCÉDURE DE RECONSTRUCTION
+
+## O.1. Prérequis
+
+Pour reprendre le travail, disposer de :
+
+- La présente sauvegarde.
+- Le document de conception.
+- Les éventuels fichiers de développement futurs.
+
+## O.2. Ordre de reconstruction
+
+1. Importer le contexte de reprise.
+2. Lire les règles de collaboration.
+3. Lire le document de conception.
+4. Vérifier les décisions validées.
+5. Identifier les pistes encore en réflexion.
+6. Reprendre au dernier point de discussion.
+
+## O.3. Vérifications obligatoires
+
+La future IA doit vérifier qu'elle a compris :
+
+- Que l'utilisateur est le créateur.
+- Qu'elle ne doit rien inventer.
+- Qu'elle doit demander des précisions.
+- Que les commentaires entre accolades ne sont pas du contenu du jeu.
+- Que les reformulations doivent être validées.
+- Que les questions doivent rester courtes.
+
+## O.4. Limites de reconstruction
+
+La reconstruction de la méthode de travail est possible avec cette sauvegarde.
+
+La reconstruction du concept est possible à partir des informations documentées.
+
+La reconstruction du code est impossible tant qu'aucun code source n'a été transmis.
+
+# P. CONTEXTE DE REPRISE POUR UNE NOUVELLE SESSION
+
+Le bloc suivant peut être copié directement dans une nouvelle conversation.
+
+## CONTEXTE DE REPRISE — PROJET-JEU-001
+
+### 1. Présentation
+
+Je développe un jeu vidéo textuel.
+
+Mon projet s'inspire de deux jeux :
+
+- The Sims.
+- Universal Paperclips.
+
+Je souhaite fusionner leurs inspirations pour créer mon propre jeu, à ma manière.
+
+Le joueur incarne une intelligence artificielle représentée sous la forme d'un majordome.
+
+Cette IA interagit avec des humains qui lui adressent des requêtes. Le joueur doit répondre à ces demandes.
+
+### 2. Contraintes du client
+
+- Le jeu doit être sous forme de texte.
+- Pas de graphismes classiques.
+- Les dessins en caractères sont autorisés.
+- Le jeu doit avoir une dimension éducative.
+- Il doit faire travailler un minimum les capacités de réflexion.
+
+Un fonctionnement sous forme de terminal est envisageable, mais pas encore décidé.
+
+### 3. Éléments de gameplay envisagés
+
+- Interactions avec des humains.
+- Requêtes humaines.
+- QCM.
+- Calcul mental.
+- Mémorisation.
+- Chronomètre.
+- Conséquences liées aux actions.
+- Gains.
+- Addons.
+- Coefficients multiplicateurs.
+- Progression potentiellement infinie.
+
+Attention : tous ces éléments ne sont pas des décisions définitives.
+
+### 4. Exemples d'interactions
+
+Calcul mental :
+
+Un nombre aléatoire compris entre 0 et 12, une opération aléatoire et un autre nombre aléatoire compris entre 0 et 12.
+
+Le joueur doit répondre.
+
+Le chronomètre démarre dès l'apparition de la requête.
+
+Trois stades d'avertissement sont envisagés :
+
+1. attention
+2. attention erreur defaillance
+3. attention, vous risquez de vous faire reinitialiser
+
+Chaque stade doit avoir une conséquence sur le jeu.
+
+Les conséquences restent à définir.
+
+Un easter egg est également envisagé :
+
+`perfect style!!!`
+
+Puissances de 2 :
+
+Le joueur doit restituer :
+
+`2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048`
+
+QCM classique :
+
+Exemple : combien font 1 + 1 ?
+
+A. 1 B. 2 C. 10 D. 11
+
+Je ne souhaite pas abuser de ce type de question.
+
+### 5. Règles impératives
+
+- Ne propose aucune idée de jeu.
+- N'invente aucune mécanique.
+- Ne prends aucune décision à ma place.
+- Demande des précisions en cas de doute.
+- Aide-moi à mieux formuler mes idées.
+- Signale les contradictions.
+- Pose des questions courtes.
+- Respecte mon temps d'écriture.
+- Ne transforme jamais une reformulation en décision validée.
+
+### 6. Statuts
+
+Utilise les statuts suivants :
+
+- VALIDÉ
+- EN RÉFLEXION
+- À CLARIFIER
+- ABANDONNÉ
+
+### 7. Commentaires entre accolades
+
+Tout ce que j'écris entre `{...}` est un commentaire privé destiné à notre échange.
+
+Ne l'intègre pas dans le contenu du jeu ou sa documentation.
+
+### 8. Point exact de reprise
+
+Nous travaillions sur les conséquences des trois stades d'avertissement du système de calcul mental.
+
+J'ai confirmé que chaque stade doit avoir une conséquence sur le jeu.
+
+La nature de ces conséquences reste à définir.
+
+Reprends directement à cet endroit.
+
+Ne me propose aucune pénalité. Demande-moi simplement ce que j'imagine.
+
+# Q. ANNEXE FIDÈLE
+
+## Q.1. Formulations originales importantes
+
+Les formulations suivantes proviennent directement des messages de l'utilisateur.
+
+Sur le projet :
+
+> « je dois coder un jeu et j'aimerais poser les base pour dès le depart pour ne pas fuir de la ligne de conduite que je cherche a construire »
+
+Sur la collaboration :
+
+> « ne me propose 0 idée juste aide moi a bien formuler mes idéer et bine les poser »
+
+> « j'ai miss clic, ne m'invente rien demande toujours »
+
+> « il a de forte chance que je m'exprime mal ou que je ne sois pas exacte donc essaie de me pousser »
+
+> « sans que sa dure des plombe car je tape tout a la main »
+
+> « ne fait pas mon travail a ma place \! »
+
+Sur la fusion des jeux :
+
+> « je fusionne les deux mais a ma sauce »
+
+Sur le rôle de l'IA :
+
+> « l'IA est le majordome et oublie le lien avec paper »
+
+Sur les interactions :
+
+> « l'ia interagie avec des humain et doit répondre a leur requette »
+
+Sur le fonctionnement du chronomètre :
+
+> « dès l'apparition »
+
+Sur les conséquences :
+
+> « chaque stade doit-il déjà avoir une conséquence sur le jeu »
+
+## Q.2. Données exactes des exemples
+
+Expression :
+
+- Nombre aléatoire : 0 à 12.
+- Opération : aléatoire.
+- Deuxième nombre aléatoire : 0 à 12.
+
+Séquence des puissances de 2 :
+
+text
+
+```text
+2
+4
+8
+16
+32
+64
+128
+256
+512
+1024
+2048
+```
+
+Messages d'avertissement :
+
+text
+
+```text
+attention
+attention erreur defaillance
+attention, vous riquer de vous faire renisialiser
+```
+
+Easter egg :
+
+text
+
+```text
+perfect style!!!
+```
+
+Les formulations des messages ont été légèrement corrigées dans certaines parties de la documentation. Les versions brutes ci-dessus sont conservées pour éviter de perdre les formulations initiales.
+
+# LIVRABLE 3 — CONTEXTE DE REPRISE
+
+ComplétéLe contexte autonome à copier dans une nouvelle session est disponible dans la section P.
+
+# LIVRABLE 4 — INVENTAIRE DES FICHIERS ET DONNÉES
+
+| Élément | État |
+| --- | --- |
+| Sauvegarde initiale 1.0 | Disponible dans la conversation |
+| Conception 0.1 | Contenu disponible |
+| Sauvegarde 0.2 | Complétée dans ce document |
+| Code source | Absent |
+| Ressources graphiques | Absentes |
+| Configuration technique | Inconnue |
+
+# LIVRABLE 5 — PLAN DE RECONSTRUCTION
+
+ComplétéLa procédure est disponible dans la section O.
+
+# LIVRABLE 6 — LISTE DE CONTRÔLE
+
+- [x]Identité du projet documentée.
+- [x]Historique reconstitué.
+- [x]Inspirations conservées.
+- [x]Contraintes du client documentées.
+- [x]Rôle de l'IA-majordome documenté.
+- [x]Exemples d'interactions conservés.
+- [x]Fonctionnement du chronomètre documenté.
+- [x]Trois stades d'avertissement conservés.
+- [x]Règles de collaboration documentées.
+- [x]Commentaires entre accolades documentés comme règle.
+- [x]Décisions et pistes séparées.
+- [x]Informations manquantes identifiées.
+- [x]Prochaine action identifiée.
+- [x]Contexte de reprise autonome fourni.
+- [x]Inventaire des ressources effectué.
+- [x]Limites de reconstruction signalées.
+
+# LIVRABLE 7 — REGISTRE DES INCERTITUDES
+
+Les incertitudes sont détaillées dans la section M.
+
+Les points les plus importants à résoudre sont :
+
+1. Les conséquences des trois stades.
+2. Les seuils du chronomètre.
+3. Le fonctionnement des interactions.
+4. La fusion précise des deux inspirations.
+5. Les gains, addons et multiplicateurs.
+6. L'organisation de l'interface.
+
+Aucune de ces informations ne doit être inventée pour compléter la documentation.
+
+# LIVRABLE 8 — MANIFESTE DE SAUVEGARDE
+
+## MANIFESTE — PROJET-JEU-001
+
+SNAPSHOT 002 · 18/11/2026 · VERSION 0.2
+
+| Document | État |
+| --- | --- |
+| 01 — Synthèse exécutive | Complète |
+| 02 — Dossier intégral | Complété |
+| 03 — Contexte de reprise | Complet |
+| 04 — Inventaire | Complet pour les ressources accessibles |
+| 05 — Reconstruction | Complète |
+| 06 — Liste de contrôle | Complète |
+| 07 — Incertitudes | Complète |
+| 08 — Manifeste | Complet |
+
+## Dépendances
+
+- Le contexte de reprise dépend des règles de collaboration.
+- Le document de conception dépend des idées communiquées et validées.
+- Le registre des décisions dépend des confirmations de l'utilisateur.
+- La documentation technique dépendra des futurs choix de développement.
+
+## Versions connues
+
+| Élément | Version |
+| --- | --- |
+| Première sauvegarde | 1.0 |
+| Document de conception | 0.1 |
+| Sauvegarde intégrale | 0.2 |
+
+## AUDIT FINAL
+
+| Section | État |
+| --- | --- |
+| A — Identité | PARTIELLE |
+| B — Historique | COMPLÈTE |
+| C — État actuel | COMPLÈTE |
+| D — Instructions | COMPLÈTE |
+| E — Connaissances | PARTIELLE |
+| F — Décisions | PARTIELLE |
+| G — Architecture | NON APPLICABLE À CE STADE |
+| H — Fichiers | PARTIELLE |
+| I — Code | NON APPLICABLE À CE STADE |
+| J — Préférences | COMPLÈTE |
+| K — Problèmes | PARTIELLE |
+| L — Tâches | COMPLÈTE |
+| M — Informations manquantes | COMPLÈTE |
+| N — Risques | PARTIELLE |
+| O — Reconstruction | COMPLÈTE |
+| P — Reprise | COMPLÈTE |
+| Q — Annexe fidèle | PARTIELLE |
+
+## Bilan final
+
+Informations récupérées :
+
+- Les règles de collaboration.
+- Les inspirations.
+- Les contraintes du client.
+- Le concept de l'IA-majordome.
+- Les premières interactions.
+- Les intentions de progression.
+- Les décisions et les incertitudes.
+- Le point exact de reprise.
+
+Informations non récupérées :
+
+- Code source.
+- Fichiers techniques.
+- Ressources graphiques.
+- Choix techniques.
+- Informations non présentes dans les conversations transmises.
+
+Risques résiduels :
+
+La principale limite est que cette sauvegarde repose sur les conversations communiquées. Elle ne permet pas de récupérer d'éventuels échanges extérieurs ou des fichiers auxquels nous n'avons pas accès.
+
+Niveau de fidélité : élevé pour les informations transmises, incomplet pour les éléments qui n'ont pas encore été définis.
+
+FIN DE LA SAUVEGARDE INTÉGRALE — PROJET-JEU-001 — VERSION 0.2
+
+Document à conserver sous le nom : sauvegarde\_integrale.md
+
+Point de reprise : définir les conséquences des trois stades d'avertissement, sans que l'assistant propose lui-même de pénalités.
+
+8. VÉRIFICATION ET CONTRÔLE DE FIDÉLITÉ
+
+Des problèmes ont eu lieu pendant la réalisation de cette sauvegarde. Il est donc possible que des erreurs, omissions, contradictions ou mauvaises interprétations se soient glissées dans le document actuellement produit.
+
+Il s'agit de la seule sauvegarde existante. Il n'y a donc pas d'autre version complète permettant de vérifier automatiquement les informations.
+
+Tu dois effectuer un contrôle particulièrement attentif de l'ensemble du document.
+
+À la fin, produis obligatoirement un résumé de vérification d'environ 20 lignes permettant à l'utilisateur de contrôler rapidement que tout correspond à ses intentions.
+
+Ce résumé doit présenter :
+
+Le concept général du jeu.
+Les objectifs.
+Les contraintes du client.
+Les inspirations.
+Le rôle du joueur et de l'IA.
+Les mécaniques envisagées.
+Les exemples d'interactions.
+Les décisions validées.
+Les éléments encore incertains.
+Le dernier point de travail.
+Les éventuelles erreurs ou contradictions détectées.
+
+Ne corrige aucune information douteuse silencieusement. Signale les problèmes et attends les corrections de l'utilisateur.
+
+La sauvegarde ne doit être considérée comme vérifiée qu'après validation de ce résumé par l'utilisateur.

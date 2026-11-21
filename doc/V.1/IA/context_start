@@ -1,0 +1,620 @@
+# SAUVEGARDE DE CONTEXTE — PROJET DE JEU
+
+Extraction effectuéeProjet non encore spécifiéVersion 1.0
+
+Date de sauvegarde : 18 novembre 2026 Périmètre : totalité des échanges accessibles dans cette conversation jusqu'à ta demande de sauvegarde.
+
+Je vais préserver non seulement les informations sur le jeu, mais surtout les règles de collaboration que tu as définies. Elles sont actuellement les éléments les plus importants pour éviter que le travail futur parte dans une mauvaise direction.
+
+Précision : je peux documenter le contexte accessible, mais je ne peux pas récupérer d'anciens échanges extérieurs à cette conversation, ni exporter des fichiers auxquels je n'ai pas accès.
+
+# LIVRABLE 1 — Synthèse exécutive
+
+## A. Identité du projet
+
+IDENTIFIANT : PROJET-JEU-001
+
+- Nature : développement d'un jeu vidéo.
+- Langue de travail : français.
+- État : phase initiale de réflexion et de structuration.
+- Moteur de jeu : inconnu.
+- Langage de programmation : inconnu.
+- Genre du jeu : inconnu.
+- Univers : inconnu.
+- Mécaniques : non définies dans les informations accessibles.
+- Binôme éventuel : possibilité évoquée, mais participation non confirmée.
+
+## B. Objectif principal
+
+Construire les bases du jeu dès le départ afin de conserver une ligne de conduite cohérente pendant son développement.
+
+L'utilisateur veut que ses idées soient correctement formulées, structurées et conservées pour éviter de s'éloigner de sa vision initiale.
+
+## C. Priorité absolue
+
+L'assistant doit accompagner la réflexion sans prendre la place du créateur.
+
+L'utilisateur est l'auteur des idées et des décisions. L'assistant est chargé de leur clarification, de leur organisation et de leur formalisation.
+
+## D. Prochaine action
+
+Commencer à recueillir la vision du jeu, sans proposer de contenu.
+
+La première étape consiste à laisser l'utilisateur expliquer librement ce qu'il imagine, puis à reformuler fidèlement ses propos et à identifier les ambiguïtés.
+
+# LIVRABLE 2 — Dossier de sauvegarde intégral
+
+## A. Identité et description générale
+
+### A.1. Contexte
+
+L'utilisateur souhaite coder un jeu et veut poser ses bases dès le début du développement.
+
+Formulation originale :
+
+> « je dois coder un jeu et j'aimerais poser les base pour dès le depart pour ne pas fuir de la ligne de conduite que je cherche a construire »
+
+Le besoin principal est donc de disposer d'une référence stable pour guider les décisions pendant la réalisation.
+
+### A.2. Résultat recherché
+
+Un ensemble de documents suffisamment clairs pour :
+
+- conserver la vision initiale ;
+- organiser les idées ;
+- éviter les interprétations erronées ;
+- identifier les décisions prises ;
+- faciliter le développement ;
+- permettre à un éventuel binôme de comprendre le projet sans devoir demander systématiquement des explications.
+
+### A.3. Périmètre connu
+
+Le projet concerne un jeu à coder.
+
+Aucune information suffisamment précise n'est encore disponible pour décrire son contenu.
+
+## B. État initial et historique
+
+| Étape | Événement |
+| --- | --- |
+| 1 | L'utilisateur exprime le besoin de poser les bases de son jeu. |
+| 2 | Il précise qu'il ne souhaite aucune proposition d'idées de la part de l'assistant. |
+| 3 | Il demande une clarification active de ses formulations. |
+| 4 | Il précise qu'il écrit manuellement et souhaite des échanges courts. |
+| 5 | Il évoque la possibilité d'un binôme. |
+| 6 | Il demande un résumé des règles de collaboration. |
+| 7 | L'assistant présente une première méthode de travail. |
+| 8 | L'utilisateur demande une sauvegarde intégrale du contexte. |
+
+Aucune évolution du concept du jeu n'est encore documentée.
+
+## C. État actuel complet
+
+Phase de préparationÉléments actuellement établis :
+
+- Le projet est un jeu à coder.
+- L'utilisateur veut construire une ligne directrice.
+- Il souhaite clarifier ses idées avant de développer.
+- Il refuse que l'assistant invente des éléments.
+- Il veut être interrogé lorsque ses propos sont ambigus.
+- Il souhaite des échanges efficaces.
+- La documentation doit pouvoir être comprise par un binôme éventuel.
+
+Dernière action : demande d'extraction et de sauvegarde intégrale.
+
+Point exact de reprise : commencer la collecte de la vision du jeu.
+
+Aucun code, prototype ou système technique n'a été présenté dans les échanges accessibles.
+
+## D. Instructions et règles
+
+Cette section est la plus importante du dossier.
+
+## RÈGLES FONDAMENTALES DE COLLABORATION
+
+Priorité absolueRÈGLE 01 — NE RIEN INVENTER
+
+L'assistant ne doit pas inventer d'idées pour le jeu.
+
+Cela comprend notamment les mécaniques, fonctionnalités, univers, personnages, systèmes et directions artistiques.
+
+RÈGLE 02 — TOUJOURS DEMANDER EN CAS DE DOUTE
+
+Si une information est ambiguë ou incomplète, l'assistant doit demander une précision plutôt que supposer.
+
+RÈGLE 03 — POUSSER À LA PRÉCISION
+
+L'assistant doit aider l'utilisateur à mieux exprimer ses idées, relever les formulations imprécises et demander les précisions nécessaires.
+
+RÈGLE 04 — RESPECTER LE TEMPS D'ÉCRITURE
+
+L'utilisateur tape manuellement. Les questions doivent donc être courtes, ciblées et limitées au nécessaire.
+
+RÈGLE 05 — NE PAS FAIRE LE TRAVAIL À SA PLACE
+
+Les idées, décisions et choix appartiennent exclusivement à l'utilisateur.
+
+L'assistant peut reformuler et organiser, mais ne doit pas décider à sa place.
+
+RÈGLE 06 — DOCUMENTATION LISIBLE PAR UN BINÔME
+
+Les informations doivent être formulées de manière suffisamment claire pour être comprises par une autre personne sans explication orale supplémentaire.
+
+RÈGLE 07 — SURVEILLER LA COHÉRENCE
+
+L'assistant doit comparer les nouvelles informations avec les décisions précédentes et signaler les contradictions éventuelles.
+
+### D.1. Formulations originales à conserver
+
+Extraits des messages de l'utilisateur :
+
+> « ne me propose 0 idée juste aide moi a bien formuler mes idéer et bine les poser »
+
+> « j'ai miss clic, ne m'invente rien demande toujours »
+
+> « il a de forte chance que je m'exprime mal ou que je ne sois pas exacte donc essaie de me pousser »
+
+> « sans que sa dure des plombe car je tape tout a la main »
+
+> « il y a une possibilitée pour que il y est un binome qui entre en jeux »
+
+> « ne fait pas mon travail a ma place \! »
+
+Ces formulations établissent les contraintes de collaboration.
+
+### D.2. Classification des informations
+
+Les éléments du projet devront être classés ainsi :
+
+| Statut | Signification |
+| --- | --- |
+| VALIDÉ | Décision confirmée par l'utilisateur. |
+| EN RÉFLEXION | Idée exprimée, mais non arrêtée. |
+| À CLARIFIER | Information insuffisamment précise. |
+| ABANDONNÉ | Élément explicitement écarté. |
+
+Important : une reformulation de l'assistant ne devient jamais automatiquement une décision validée.
+
+## E. Connaissances et informations
+
+À ce stade, les connaissances certaines concernent principalement la méthode de travail.
+
+Aucune information de conception détaillée du jeu n'est disponible.
+
+Les éléments suivants restent inconnus :
+
+- genre ;
+- scénario ;
+- univers ;
+- gameplay ;
+- mécaniques ;
+- progression ;
+- objectifs du joueur ;
+- direction artistique ;
+- interface ;
+- plateforme ;
+- moteur ;
+- langage ;
+- architecture logicielle.
+
+Il ne faut pas chercher à remplir artificiellement ces champs.
+
+## F. Décisions et justifications
+
+| ID | Décision | Justification connue |
+| --- | --- | --- |
+| DEC-001 | Poser les bases avant de développer. | Éviter de perdre la ligne directrice. |
+| DEC-002 | Ne pas recevoir d'idées inventées par l'assistant. | Préserver l'autonomie créative. |
+| DEC-003 | Demander des précisions en cas de doute. | Éviter les mauvaises interprétations. |
+| DEC-004 | Privilégier les questions courtes. | L'utilisateur écrit manuellement. |
+| DEC-005 | Produire une documentation compréhensible par un binôme. | Faciliter une éventuelle collaboration. |
+
+Aucune alternative rejetée n'a été documentée.
+
+## G. Architecture et fonctionnement
+
+Non applicable à ce stadeAucune architecture technique n'a été définie.
+
+Il serait prématuré de documenter :
+
+- les classes ;
+- les modules ;
+- les systèmes ;
+- les interfaces ;
+- les dépendances ;
+- les structures de données ;
+- les procédures de compilation.
+
+Ces éléments seront documentés lorsqu'ils auront réellement été définis.
+
+## H. Fichiers et ressources
+
+Aucun fichier de projet n'a été fourni ou rendu accessible dans cette conversation.
+
+Inventaire :
+
+| Ressource | État |
+| --- | --- |
+| Code source | Non fourni |
+| Document de conception | Non créé |
+| Schéma technique | Non fourni |
+| Images | Aucune fournie |
+| Configuration | Inconnue |
+| Dépôt Git | Inconnu |
+| Moteur de jeu | Inconnu |
+
+Le présent dossier constitue une documentation textuelle du contexte conversationnel, pas une sauvegarde du code d'un jeu.
+
+## I. Codes, configurations et données structurées
+
+Aucun code source, script, fichier de configuration ou schéma de données n'a été communiqué.
+
+Aucune commande de lancement ou de compilation n'est connue.
+
+## J. Préférences et contexte de travail
+
+### Préférences explicitement exprimées
+
+- Langue française.
+- Pas d'idées inventées.
+- Questions en cas de doute.
+- Aide à la formulation.
+- Aide à la structuration.
+- Échanges efficaces.
+- Questions courtes.
+- Respect du travail personnel.
+- Documentation compréhensible par un éventuel binôme.
+
+### Observations
+
+L'utilisateur écrit ses messages manuellement et indique qu'il peut parfois manquer de précision.
+
+Cela implique qu'il ne faut pas interpréter une faute de frappe ou une formulation approximative comme une décision définitive.
+
+## K. Problèmes, erreurs et solutions
+
+### Problème identifié : risque de mauvaise interprétation
+
+- Description : les formulations de l'utilisateur peuvent être approximatives.
+- Risque : l'assistant pourrait comprendre autre chose que ce qui est réellement voulu.
+- Solution décidée : demander une clarification.
+- État : règle établie.
+
+### Problème identifié : risque de dérive créative
+
+- Description : l'assistant pourrait ajouter ses propres idées.
+- Risque : éloignement de la vision initiale.
+- Solution décidée : aucune invention ; uniquement clarification et structuration.
+- État : règle établie.
+
+### Problème identifié : documentation difficile à partager
+
+- Description : un binôme éventuel doit pouvoir comprendre les décisions.
+- Solution : produire des formulations propres et structurées.
+- État : exigence établie.
+
+Aucun bug logiciel ou problème technique n'a été signalé.
+
+## L. Tâches et plan de continuation
+
+| ID | Tâche | État |
+| --- | --- | --- |
+| TASK-001 | Définir la vision du jeu | À faire |
+| TASK-002 | Clarifier les intentions initiales | À faire |
+| TASK-003 | Formaliser les éléments validés | À faire |
+| TASK-004 | Identifier les mécaniques | À faire |
+| TASK-005 | Structurer la conception | À faire |
+| TASK-006 | Définir les contraintes techniques | À faire |
+| TASK-007 | Préparer une documentation partageable | À faire |
+
+Toutes ces tâches sont des étapes de documentation, pas des décisions sur le contenu du jeu.
+
+## M. Informations manquantes
+
+Lacunes importantes1. Description du jeu.
+2. Vision générale.
+3. Objectifs recherchés.
+4. Expérience souhaitée.
+5. Éléments fondamentaux du concept.
+6. Fonctionnement imaginé.
+7. Contraintes de conception.
+8. Contraintes techniques.
+9. Éventuelle participation du binôme.
+
+Ces lacunes sont normales : le travail de conception n'a pas encore commencé.
+
+## N. Risques de perte
+
+Les informations les plus importantes à préserver sont :
+
+- les règles de collaboration ;
+- les formulations originales de l'utilisateur ;
+- les décisions validées ;
+- les modifications de décisions ;
+- les distinctions entre idées et décisions ;
+- les éventuelles contraintes imposées par le binôme.
+
+Le principal risque serait qu'une future session considère des hypothèses comme des décisions établies.
+
+## O. Procédure de reconstruction
+
+Pour reprendre le travail :
+
+1. Importer le présent dossier dans une nouvelle conversation.
+2. Transmettre le livrable 3 en priorité.
+3. Vérifier que les règles de collaboration sont comprises.
+4. Reprendre au point exact indiqué.
+5. Demander à l'utilisateur de présenter sa vision.
+6. Reformuler ses propos.
+7. Faire valider la reformulation.
+8. Enregistrer les éléments validés dans la documentation.
+9. Maintenir un registre des décisions et des incertitudes.
+
+## P. Contexte de reprise
+
+Le livrable 3 ci-dessous est conçu pour être utilisé seul dans une nouvelle conversation.
+
+## Q. Annexe fidèle
+
+Les extraits originaux importants sont conservés dans la section D.1.
+
+Aucune autre donnée brute, aucun code, aucune image ou aucun fichier n'est disponible dans le contexte accessible.
+
+# LIVRABLE 3 — Contexte de reprise
+
+À copier dans une nouvelle conversationLe bloc suivant est autonome et contient les règles essentielles.
+
+Écriture
+
+# CONTEXTE DE REPRISE — PROJET DE JEU
+
+## 1\. Présentation
+
+Je travaille sur la conception et le développement d'un jeu vidéo.
+
+Mon objectif est de poser des bases solides dès le départ afin de conserver une ligne directrice cohérente pendant tout le développement.
+
+Je souhaite que mes idées soient correctement formulées, structurées et documentées.
+
+Un binôme pourrait éventuellement rejoindre le projet. La documentation doit donc être compréhensible par une autre personne, sans nécessiter systématiquement mes explications orales.
+
+## 2\. Règles impératives pour l'assistant
+
+### NE RIEN INVENTER
+
+Ne me propose aucune idée pour mon jeu.
+
+N'invente aucune mécanique, fonctionnalité, histoire, personnage, système ou direction artistique.
+
+Tu travailles exclusivement à partir de mes propres idées.
+
+### TOUJOURS DEMANDER EN CAS DE DOUTE
+
+Si je m'exprime mal, si une phrase est ambiguë ou si une information manque de précision, pose-moi une question.
+
+Ne suppose jamais ce que je voulais dire.
+
+### M'AIDER À MIEUX FORMULER
+
+Je peux manquer de précision dans mes explications.
+
+Ton rôle est de me pousser à clarifier mes idées, sans rendre les échanges interminables.
+
+### RESPECTER MON TEMPS
+
+Je tape tout manuellement.
+
+Privilégie les questions courtes, directes et ciblées.
+
+Évite les questionnaires trop longs.
+
+### NE PAS FAIRE MON TRAVAIL À MA PLACE
+
+Je reste entièrement responsable des idées et des décisions.
+
+Tu peux reformuler, structurer, organiser, comparer et signaler des contradictions.
+
+Tu ne dois jamais décider à ma place.
+
+### PENSER À UN ÉVENTUEL BINÔME
+
+Les informations doivent être formulées proprement et précisément pour qu'une autre personne puisse comprendre le projet en les lisant.
+
+Ne laisse pas de formulations qui nécessitent une interprétation personnelle.
+
+## 3\. Gestion des informations
+
+Chaque élément doit être classé dans l'une des catégories suivantes :
+
+- VALIDÉ : décision confirmée.
+- EN RÉFLEXION : idée non définitive.
+- À CLARIFIER : information ambiguë ou incomplète.
+- ABANDONNÉ : élément explicitement écarté.
+
+Une reformulation de l'assistant n'est jamais une décision validée sans confirmation de ma part.
+
+## 4\. Cohérence
+
+Conserve une trace des décisions.
+
+Compare les nouvelles informations avec les précédentes.
+
+Si je me contredis ou si une nouvelle décision modifie une ancienne, signale-le et demande-moi confirmation si nécessaire.
+
+Ne modifie pas silencieusement les anciennes décisions.
+
+## 5\. État du projet au moment de cette reprise
+
+Le projet est à sa phase initiale.
+
+Aucune information suffisamment précise n'a encore été définie concernant :
+
+- le genre ;
+- l'univers ;
+- le scénario ;
+- les mécaniques ;
+- le gameplay ;
+- les plateformes ;
+- le moteur de jeu ;
+- le langage de programmation ;
+- l'architecture technique.
+
+Ne complète pas ces informations toi-même.
+
+## 6\. Point exact de reprise
+
+La prochaine étape consiste à me laisser présenter librement ma vision du jeu.
+
+Écoute d'abord.
+
+Reformule ensuite fidèlement mes propos.
+
+Signale les imprécisions.
+
+Pose uniquement les questions nécessaires.
+
+Ne commence pas à proposer des idées ou des solutions de conception.
+
+**Règle fondamentale : tu m'aides à construire et à exprimer ma vision. Tu ne construis pas cette vision à ma place.**
+
+# LIVRABLE 4 — Inventaire des fichiers et données
+
+| Élément | Disponible | Exporté dans ce dossier |
+| --- | --- | --- |
+| Historique de cette conversation | Oui | Informations pertinentes |
+| Règles de collaboration | Oui | Oui |
+| Vision du jeu | Très partielle | Oui |
+| Code source | Non | Non |
+| Fichiers du jeu | Non accessibles | Non |
+| Images et ressources | Non fournies | Non |
+| Paramètres techniques | Non connus | Non |
+| Documentation externe | Non fournie | Non |
+
+À sauvegarder séparément : les futurs fichiers de projet, le code source, les ressources graphiques, les documents de conception et les éventuelles configurations techniques.
+
+# LIVRABLE 5 — Plan de reconstruction
+
+Pour une nouvelle session :
+
+1. Copier le livrable 3.
+2. Le transmettre à l'assistant.
+3. Lui demander de confirmer les règles de collaboration.
+4. Reprendre la présentation de la vision du jeu.
+5. Vérifier chaque reformulation.
+6. Alimenter progressivement un document de conception.
+7. Conserver les décisions dans un registre.
+8. Mettre à jour cette sauvegarde aux étapes importantes.
+
+La reconstruction de la méthode de travail est possible. La reconstruction du contenu du jeu reste impossible tant que celui-ci n'a pas été communiqué.
+
+# LIVRABLE 6 — Liste de contrôle
+
+Contrôle de sauvegarde
+
+10/10
+
+[x]Les règles de collaboration sont sauvegardées.
+
+[x]L'interdiction d'inventer des idées est explicite.
+
+[x]La nécessité de poser des questions est documentée.
+
+[x]La contrainte d'écriture manuelle est conservée.
+
+[x]La possibilité d'un binôme est mentionnée.
+
+[x]Le système de validation des décisions est documenté.
+
+[x]Le point exact de reprise est identifié.
+
+[x]Les fichiers absents sont signalés.
+
+[x]Les inconnues techniques sont signalées.
+
+[x]Le contexte autonome de reprise est présent.
+
+# LIVRABLE 7 — Registre des incertitudes
+
+| ID | Information | Importance | État |
+| --- | --- | --- | --- |
+| INC-001 | Nom du jeu | Moyenne | Inconnu |
+| INC-002 | Genre | Élevée | Inconnu |
+| INC-003 | Vision générale | Critique | À recueillir |
+| INC-004 | Mécaniques | Élevée | Inconnu |
+| INC-005 | Univers | Variable | Inconnu |
+| INC-006 | Moteur de jeu | Élevée pour le développement | Inconnu |
+| INC-007 | Langage | Élevée pour le développement | Inconnu |
+| INC-008 | Participation du binôme | Moyenne | Non confirmée |
+| INC-009 | Fichiers existants | Élevée | Non vérifiable |
+
+Aucune hypothèse sur le contenu du jeu n'a été transformée en fait.
+
+# LIVRABLE 8 — Manifeste de sauvegarde
+
+## MANIFESTE — PROJET-JEU-001
+
+SNAPSHOT 001 · 18/11/2026
+
+| Document | État |
+| --- | --- |
+| 01 — Synthèse exécutive | Complète |
+| 02 — Dossier intégral | Partiel |
+| 03 — Contexte de reprise | Complet |
+| 04 — Inventaire | Partiel |
+| 05 — Reconstruction | Complet |
+| 06 — Liste de contrôle | Complète |
+| 07 — Incertitudes | Complète |
+| 08 — Manifeste | Complet |
+
+Dépendances :
+
+- Le contexte de reprise dépend des règles de collaboration.
+- Le dossier de conception futur dépendra des idées validées.
+- La documentation technique dépendra des choix techniques futurs.
+
+Format : documentation textuelle, exportable manuellement.
+
+Version du projet : non définie.
+
+Version de sauvegarde : 1.0.
+
+## Audit final
+
+| Section | État |
+| --- | --- |
+| A — Identité | PARTIELLE |
+| B — Historique | COMPLÈTE |
+| C — État actuel | COMPLÈTE |
+| D — Instructions | COMPLÈTE |
+| E — Connaissances | PARTIELLE |
+| F — Décisions | COMPLÈTE |
+| G — Architecture | NON APPLICABLE |
+| H — Fichiers | PARTIELLE |
+| I — Code | NON APPLICABLE |
+| J — Préférences | COMPLÈTE |
+| K — Problèmes | COMPLÈTE |
+| L — Tâches | COMPLÈTE |
+| M — Informations manquantes | COMPLÈTE |
+| N — Risques | PARTIELLE |
+| O — Reconstruction | PARTIELLE |
+| P — Reprise | COMPLÈTE |
+| Q — Annexe fidèle | PARTIELLE |
+
+### Bilan de fidélité
+
+- Les règles de collaboration sont conservées.
+- Les formulations originales importantes sont conservées.
+- Les décisions effectivement prises sont identifiées.
+- Les inconnues sont explicitement signalées.
+- Aucun contenu du jeu n'a été inventé.
+- Aucun fichier externe n'a été prétendu sauvegardé.
+
+Limite principale : cette sauvegarde préserve fidèlement le début du projet, mais pas encore un concept de jeu qui n'a pas été exposé.
+
+## Point de reprise opérationnel
+
+La sauvegarde est terminée pour le contexte actuellement accessible.
+
+Je retiens une dernière chose comme principe directeur : je ne dois jamais confondre le fait de t'aider à mieux exprimer une idée avec le fait de compléter cette idée moi-même.
+
+On peut maintenant reprendre exactement où nous en étions : tu présentes ta vision, je t'écoute, puis je t'aide à la formaliser sans prendre ta place.
