@@ -1,3 +1,10 @@
+## TODO
+- A DEMANDER AU PLUS VITE 
+	- Est-il possible d'intégrer la notion de temps dans ijava ?
+		- (sinnon la recréer (ex avec un for))
+	- Est-il possible d'utiliser des base de donnée ou on doit les ecrire en java ?
+
+## NEW
 Pour les queston est-ce que l'on intègre une fonction pour faire un historique des question deja passer et donc eviter de remmetre celle deja faite ?
 Esc-ce que l'on rajoute un seting pour les mot familier 
     ex : 
