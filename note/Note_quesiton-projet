@@ -1,1 +1,19 @@
 Pour les queston est-ce que l'on intègre une fonction pour faire un historique des question deja passer et donc eviter de remmetre celle deja faite ?
+Esc-ce que l'on rajoute un seting pour les mot familier 
+    ex : 
+        # 3. Conversion
+        Dit mon bb d'amour pourrais tu me dire combien fait 2+2 ?
+
+        ```
+        if readstring = 4
+            print("MAIS JE LE VOULAIS EN BASE 2 C****D" !!!!)	# C****D = CONNARD
+        else if readstring = 100								# 100 soit 4 en binaire
+            print ("MAIS TU NE MA PAS DEMANDER EN QUEL BASE J'AI BESOIN !!!")
+        else													# Tout sauf les carractère invisible
+            print ("je veux en base 2 stp")
+        ```
+
+
+
+-------
+Regarder les temps de reaction d'un etre humain pour "Calcul mental sous pression"
