@@ -47,7 +47,7 @@ Le joueur doit restituer les puissances de 2 jusqu'à 2048.
 
 **Séquence attendue :**
 
-`2 - 4 - 8 - 16 - 32 - 64 - 128 - 256 - 512 - 1024 - 2048`
+`2 - 4 - 8 - 16 - 32 - 64 - 128 - 256 - 512 - 1024 - 2048 - 4096`
 
 Le joueur doit restituer la séquence sans erreur.
 

@@ -1,0 +1,103 @@
+Question|A|B|C|D
+En Java, quel mot-clé permet de déclarer une classe ?|function|class|define|object
+Quel est le résultat de 5 + 3 en Java ?|53|8|2|15
+Quel type Java permet de stocker un nombre entier ?|String|boolean|int|double
+Quelle instruction permet d'afficher du texte dans la console Java ?|System.out.println()|Console.show()|print.text()|display()
+Quel symbole termine généralement une instruction Java ?|:|;|.|,
+Quel composant d'un ordinateur exécute les instructions ?|Processeur|Clavier|Écran|Disque dur
+Que signifie RAM ?|Random Access Memory|Read Automatic Machine|Rapid Application Module|Remote Access Memory
+Quel système d'exploitation est open source ?|Windows|Linux|macOS|iOS
+Quel appareil permet de connecter plusieurs ordinateurs à un réseau local ?|Imprimante|Switch|Écran|Scanner
+Que signifie CPU ?|Central Processing Unit|Computer Personal Unit|Central Program Utility|Control Processing User
+Quel est le résultat de 15 * 4 ?|45|50|60|65
+Combien de côtés possède un hexagone ?|5|6|7|8
+Quelle est la capitale de l'Allemagne ?|Munich|Hambourg|Berlin|Francfort
+En quelle année a commencé la Révolution française ?|1789|1815|1914|1848
+Quel est le plus grand océan du monde ?|Atlantique|Indien|Arctique|Pacifique
+Quelle planète est surnommée la planète rouge ?|Vénus|Mars|Jupiter|Mercure
+Quel scientifique est associé à la théorie de la relativité ?|Isaac Newton|Galilée|Albert Einstein|Louis Pasteur
+En Java, que vaut 10 % 3 ?|1|2|3|0
+Quel est le résultat de 2 + 3 * 4 ?|20|14|24|11
+Quel est le rôle principal d'une adresse IP ?|Identifier un appareil sur un réseau IP|Augmenter la mémoire vive|Chiffrer les fichiers|Accélérer le processeur
+En Java, quel mot-clé permet de créer une constante ?|var|final|static|constant
+Quel type Java permet de stocker une valeur vraie ou fausse ?|int|String|boolean|double
+Quelle valeur représente un booléen vrai en Java ?|true|yes|1|vrai
+Quel opérateur Java permet de tester une égalité entre deux valeurs primitives ?|=|==|!=|equals
+Quelle instruction Java permet de créer une condition ?|if|for|class|import
+Quelle boucle Java permet de répéter des instructions un nombre connu de fois ?|if|for|switch|try
+Quel mot-clé permet de quitter immédiatement une boucle ?|continue|break|return|stop
+Quel mot-clé permet de déclarer une méthode en Java ?|method|function|Aucun mot-clé spécifique|define
+Quel est le nom de la méthode principale habituellement utilisée pour démarrer un programme Java ?|start()|main()|run()|begin()
+Quel est le type d'une chaîne de caractères en Java ?|char|String|text|int
+Quel est le résultat de 8 / 3 avec deux variables de type int en Java ?|2|2.66|3|Erreur
+Quel est le résultat de 7 % 2 en Java ?|0|1|2|3
+Quel mot-clé permet de créer un nouvel objet en Java ?|class|new|this|object
+Une classe Java représente principalement quoi ?|Un modèle pour créer des objets|Un réseau informatique|Un fichier image|Une boucle
+Un objet est quoi en programmation orientée objet ?|Une instance d'une classe|Une variable obligatoirement entière|Une méthode|Un compilateur
+Quel mot-clé permet de faire hériter une classe d'une autre en Java ?|implements|extends|inherits|super
+Quel mot-clé permet de référencer l'objet courant en Java ?|self|current|this|object
+Quel est le rôle d'un constructeur Java ?|Initialiser un nouvel objet|Supprimer une classe|Afficher un texte|Compiler un programme
+Quelle méthode permet de comparer le contenu de deux chaînes Java ?|==|equals()|compareMemory()|same()
+Quel est le rôle de la JVM ?|Exécuter le bytecode Java|Créer des pages web|Stocker les fichiers|Gérer les adresses IP
+Quelle extension possède généralement un fichier source Java ?|.class|.java|.exe|.jar
+Qu'est-ce qu'un algorithme ?|Une suite d'instructions pour résoudre un problème|Un composant matériel|Un système d'exploitation|Un câble réseau
+Quelle structure de données fonctionne selon le principe FIFO ?|Pile|File|Arbre|Graphe
+Quelle structure de données fonctionne selon le principe LIFO ?|File|Pile|Tableau|Réseau
+Quel est le résultat de la recherche d'un élément dans un tableau avec une recherche linéaire dans le pire des cas ?|O(1)|O(log n)|O(n)|O(n²)
+À quoi sert une variable dans un programme ?|Stocker une valeur|Éteindre l'ordinateur|Créer un réseau|Compiler du code
+Qu'est-ce qu'une boucle infinie ?|Une boucle qui ne se termine jamais|Une boucle exécutée une seule fois|Une boucle sans condition|Une boucle qui supprime le programme
+Quel est le rôle d'un commentaire dans le code ?|Expliquer le fonctionnement du code|Accélérer le processeur|Créer une variable|Lancer le programme
+Quel est le résultat de 2 puissance 10 ?|512|1024|2048|256
+Quel est le rôle d'un test informatique ?|Vérifier le comportement d'un programme|Augmenter la taille du code|Créer un ordinateur|Remplacer le développeur
+Que signifie HTTP ?|HyperText Transfer Protocol|High Transfer Text Program|Host Technical Transfer Protocol|Hyper Terminal Text Process
+Quel protocole permet de sécuriser les échanges HTTP ?|FTP|HTTPS|SMTP|DHCP
+Quel service permet de traduire un nom de domaine en adresse IP ?|DHCP|DNS|FTP|SSH
+Combien de bits possède une adresse IPv4 ?|16|32|64|128
+Quel port est utilisé par défaut par HTTP ?|21|22|80|443
+Quel port est utilisé par défaut par HTTPS ?|25|53|80|443
+Quel protocole est orienté connexion ?|UDP|TCP|IP|ARP
+Quel équipement permet de relier différents réseaux ?|Switch|Routeur|Clavier|Écran
+Quelle commande Linux permet de lister les fichiers ?|pwd|ls|cd|rm
+Quelle commande Linux permet d'afficher le répertoire courant ?|ls|cd|pwd|mkdir
+Que signifie SSD ?|Solid State Drive|System Storage Data|Super Speed Disk|Software System Device
+Quelle mémoire est généralement volatile ?|Disque dur|SSD|RAM|Clé USB
+Combien font 25 * 4 ?|50|75|100|125
+Combien vaut la moitié de 150 ?|50|65|75|100
+Quel est le résultat de 12² ?|24|124|144|122
+Combien vaut 25 % de 200 ?|25|40|50|75
+Combien de degrés mesure un angle droit ?|45|90|180|360
+Quel est le nombre premier parmi ces propositions ?|9|15|17|21
+Combien font 3/4 en pourcentage ?|25 %|50 %|75 %|80 %
+Quelle est la racine carrée de 81 ?|7|8|9|10
+Combien de secondes y a-t-il dans 5 minutes ?|60|120|300|500
+Quel est le résultat de 2 * (5 + 3) ?|13|16|18|20
+Qui était le premier empereur des Français ?|Louis XIV|Napoléon Ier|Charlemagne|Louis XVI
+En quelle année a eu lieu la fin de la Seconde Guerre mondiale en Europe ?|1918|1939|1945|1950
+Quel peuple a construit les pyramides de Gizeh ?|Les Romains|Les Égyptiens de l'Antiquité|Les Grecs|Les Vikings
+Quel événement est associé au 14 juillet 1789 ?|La prise de la Bastille|Le sacre de Napoléon|La bataille de Waterloo|La signature de l'armistice
+Qui a peint La Joconde ?|Vincent van Gogh|Pablo Picasso|Léonard de Vinci|Claude Monet
+Quel mur est tombé en 1989 ?|Le mur de Rome|Le mur de Berlin|Le mur de Londres|Le mur de Paris
+Quelle civilisation est à l'origine des Jeux olympiques antiques ?|Les Égyptiens|Les Romains|Les Grecs|Les Perses
+Qui était le premier homme à marcher sur la Lune ?|Youri Gagarine|Neil Armstrong|Buzz Aldrin|Thomas Pesquet
+En quelle année a été signée la Déclaration des droits de l'homme et du citoyen en France ?|1789|1799|1848|1905
+Quel navigateur européen a atteint les Amériques en 1492 ?|Vasco de Gama|Christophe Colomb|Magellan|Marco Polo
+Quel est le plus grand pays du monde en superficie ?|Canada|Chine|Russie|États-Unis
+Quelle est la capitale de l'Espagne ?|Barcelone|Madrid|Séville|Valence
+Quel fleuve traverse Paris ?|La Loire|Le Rhône|La Seine|La Garonne
+Sur quel continent se trouve le Brésil ?|Afrique|Asie|Amérique du Sud|Europe
+Quelle est la capitale du Japon ?|Kyoto|Osaka|Tokyo|Hiroshima
+Quel pays a la forme d'une botte sur une carte ?|Grèce|Italie|Portugal|Norvège
+Quel est le plus haut sommet du monde ?|Mont Blanc|K2|Everest|Kilimandjaro
+Dans quel océan se trouve l'île de Madagascar ?|Atlantique|Pacifique|Indien|Arctique
+Quelle est la capitale du Canada ?|Toronto|Montréal|Ottawa|Vancouver
+Quel pays est surnommé le pays du Soleil-Levant ?|Chine|Japon|Corée du Sud|Thaïlande
+Quelle est la complexité temporelle moyenne de la recherche dans une table de hachage bien dimensionnée ?|O(1)|O(log n)|O(n)|O(n²)
+Quel problème est NP-complet ?|Le tri par insertion|Le problème SAT|La recherche linéaire|Le calcul du minimum
+Quel théorème affirme qu'un système distribué ne peut pas garantir simultanément cohérence, disponibilité et tolérance au partitionnement dans le modèle CAP ?|Théorème de Pythagore|Théorème CAP|Théorème de Bayes|Théorème de Fermat
+Quel problème informatique est rendu célèbre par Alan Turing et est indécidable en général ?|Le problème du tri|Le problème de l'arrêt|Le problème du plus court chemin|Le problème de la recherche dichotomique
+Quelle propriété ACID garantit qu'une transaction est entièrement réalisée ou annulée ?|Cohérence|Isolation|Atomicité|Durabilité
+Quel algorithme cryptographique est un exemple de chiffrement symétrique ?|RSA|AES|Diffie-Hellman|ECDSA
+Quel est le rôle principal d'un compilateur ?|Traduire un programme source vers une représentation cible|Augmenter la mémoire vive|Acheminer les paquets réseau|Créer des sauvegardes
+Dans un système distribué, que désigne une panne byzantine ?|Une panne où un participant peut envoyer des informations arbitraires ou contradictoires|Une panne de disque uniquement|Une perte de connexion toujours temporaire|Une erreur de syntaxe
+Quelle est la complexité temporelle de la multiplication classique de deux matrices carrées de taille n ?|O(n)|O(n²)|O(n³)|O(log n)
+Quel est l'objectif principal du gradient descent en apprentissage automatique ?|Minimiser une fonction de coût|Trier les données|Augmenter le nombre de variables|Chiffrer les données
