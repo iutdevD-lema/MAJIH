@@ -13,9 +13,8 @@ Est-ce que l'on rajoute un seting pour les mot familier
 
 Rep oui on peut avec une variable au début de la fonction mais faudrait stocker  fois plus de réponses pour les questions dcp, c'est faisable mais gourmand  
 
-##    ex : 
-##        # 3. Conversion
-##        Dit mon bb d'amour pourrais tu me dire combien fait 2+2 ?
+    ex :         # 3. Conversion
+        Dit mon bb d'amour pourrais tu me dire combien fait 2+2 ?
         ```
         if readstring = 4
             print("MAIS JE LE VOULAIS EN BASE 2 C****D" !!!!)	# C****D = CONNARD
