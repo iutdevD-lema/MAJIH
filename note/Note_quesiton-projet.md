@@ -6,6 +6,7 @@
 
 ## NEW
 Pour les queston est-ce que l'on intègre une fonction pour faire un historique des question deja passer et donc eviter de remmetre celle deja faite ?
+		-> Le mieux est de mettre les questions dans un tableau, on peut faire un tableau par difficulté de question et les retirer  du tableau une fois posée
 Esc-ce que l'on rajoute un seting pour les mot familier 
     ex : 
         # 3. Conversion
