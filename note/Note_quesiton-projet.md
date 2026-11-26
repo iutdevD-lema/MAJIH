@@ -5,14 +5,17 @@
 	- Est-il possible d'utiliser des base de donnée ou on doit les ecrire en java ?
 
 ## NEW
-Pour les queston est-ce que l'on intègre une fonction pour faire un historique des question deja passer et donc eviter de remmetre celle deja faite ?
-Rep : Le mieux est de mettre les questions dans un tableau, on peut faire un tableau par difficulté de question et les retirer  du tableau une fois posée
-Esc-ce que l'on rajoute un seting pour les mot familier 
-Rep oui on peut avec une variable au début de la fonction mais faudrait stocker  fois plus de réponses pour les questions dcp, c'est faisable mais gourmand
-    ex : 
-        # 3. Conversion
-        Dit mon bb d'amour pourrais tu me dire combien fait 2+2 ?
+Pour les queston est-ce que l'on intègre une fonction pour faire un historique des question deja passer et donc eviter de remmetre celle deja faite ?  
 
+Rep : Le mieux est de mettre les questions dans un tableau, on peut faire un tableau par difficulté de question et les retirer du tableau une fois posée  
+
+Est-ce que l'on rajoute un seting pour les mot familier   
+
+Rep oui on peut avec une variable au début de la fonction mais faudrait stocker  fois plus de réponses pour les questions dcp, c'est faisable mais gourmand  
+
+##    ex : 
+##        # 3. Conversion
+##        Dit mon bb d'amour pourrais tu me dire combien fait 2+2 ?
         ```
         if readstring = 4
             print("MAIS JE LE VOULAIS EN BASE 2 C****D" !!!!)	# C****D = CONNARD
